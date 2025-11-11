@@ -1,0 +1,93 @@
+@charset "UTF-8";
+footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 60px 0;
+  background-color: #fff;
+  color: #333;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.container-footer-flex {
+  display: flex;
+  flex-direction: column;
+  flex: 1; /* займає всю доступну ширину лівої частини */
+  max-width: 640px;
+}
+.container-footer-flex h4 {
+  font-weight: 600;
+  font-size: 15px;
+  margin-bottom: 10px;
+}
+.container-footer-flex p {
+  color: #666;
+}
+
+.footer-columns {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  margin-bottom: 20px;
+}
+
+.footer-column {
+  min-width: 120px;
+}
+.footer-column ul {
+  list-style: none;
+  padding: 0;
+}
+.footer-column ul li {
+  margin-bottom: 6px;
+}
+.footer-column ul li a {
+  text-decoration: none;
+  color: #555;
+}
+.footer-column ul li a:hover {
+  color: #d62828;
+}
+
+.footer-column-contact {
+  max-width: 373px;
+  flex-shrink: 0;
+}
+.footer-column-contact h4 {
+  font-weight: 600;
+  font-size: 15px;
+  margin-bottom: 10px;
+}
+.footer-column-contact p {
+  color: #666;
+  margin-bottom: 10px;
+}
+.footer-column-contact .contact-list {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  max-height: 282px;
+  gap: 60px; /* ✅ збільшує відстань між пунктами */
+}
+.footer-column-contact .contact-list li {
+  display: flex;
+  justify-content: left;
+  gap: 8px;
+  margin-bottom: 10px;
+  gap: 12px;
+}
+.footer-column-contact .contact-list li img {
+  width: 18px;
+  height: 18px;
+  margin-top: 2px;
+}
+.footer-column-contact .contact-list li a {
+  text-decoration: none;
+  color: #d62828;
+}
+.footer-column-contact .contact-list li a:hover {
+  text-decoration: underline;
+}
+
+/*# sourceMappingURL=footer.css.map */

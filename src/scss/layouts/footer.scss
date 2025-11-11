@@ -1,0 +1,103 @@
+footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 60px 0;
+  background-color: #fff;
+  color: #333;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.container-footer-flex {
+  display: flex;
+  flex-direction: column;
+  flex: 1; /* займає всю доступну ширину лівої частини */
+  max-width: 640px;
+
+  h4 {
+    font-weight: 600;
+    font-size: 15px;
+    margin-bottom: 10px;
+  }
+
+  p {
+    color: #666;
+  }
+}
+
+.footer-columns {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  margin-bottom: 20px;
+}
+
+.footer-column {
+  min-width: 120px;
+
+  ul {
+    list-style: none;
+    padding: 0;
+
+    li {
+      margin-bottom: 6px;
+
+      a {
+        text-decoration: none;
+        color: #555;
+
+        &:hover {
+          color: #d62828;
+        }
+      }
+    }
+  }
+}
+
+.footer-column-contact {
+  max-width: 373px;
+  flex-shrink: 0;
+
+  h4 {
+    font-weight: 600;
+    font-size: 15px;
+    margin-bottom: 10px;
+  }
+
+  p {
+    color: #666;
+    margin-bottom: 10px;
+  }
+
+  .contact-list {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    max-height: 282px;
+  gap: 60px; /* ✅ збільшує відстань між пунктами */
+
+    li {
+      display: flex;
+      justify-content:left;
+      gap: 8px;
+      margin-bottom: 10px;
+       gap: 12px; 
+
+      img {
+        width: 18px;
+        height: 18px;
+        margin-top: 2px;
+      }
+
+      a {
+        text-decoration: none;
+        color: #d62828;
+
+        &:hover {
+          text-decoration: underline;
+        }
+      }
+    }
+  }
+}

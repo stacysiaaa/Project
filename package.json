@@ -2,6 +2,7 @@
   "name": "project-template",
   "version": "1.0.0",
   "description": "Capstone Project Template ",
+  "build": "echo \"Dummy build script required for Autocode Compile\"",
   "repository": {
     "type": "git",
     "url": "https://autocode.git.epam.com/campus_javascript/capstone-project/project-template.git"
@@ -10,7 +11,14 @@
   "author": "",
   "type": "commonjs",
   "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+ 
+ "scripts": {
+"compile-sass": "sass --watch src/scss/main.scss:dist/css/main.css",
+  "compile-sass-once": "sass src/scss/main.scss:dist/css/main.css",
+    "sass:footer": "sass src/scss/layouts/_footer.scss dist/css/layouts/footer.css --watch",
+  "dev": "start npm run compile-sass & live-server dist"
+},
+  "devDependencies": {
+    "sass": "^1.93.3"
   }
 }
