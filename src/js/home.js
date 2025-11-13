@@ -1,4 +1,3 @@
-// 🌐 Універсальна функція для завантаження JSON
 async function fetchData() {
   const response = await fetch('./assets/data.json');
   if (!response.ok) {
@@ -7,7 +6,6 @@ async function fetchData() {
   return response.json();
 }
 
-// 🧩 Рендер картки для Selected Products
 function createProductCard(item) {
   const imageUrl = encodeURI(item.imageUrl?.trim() || '');
   const salesBadge = item.salesStatus ? '<div class="badge">Sale</div>' : '';
@@ -23,7 +21,6 @@ function createProductCard(item) {
   `;
 }
 
-// 🧩 Рендер картки для New Products
 function createNewProductCard(item) {
   const imageUrl = encodeURI(item.imageUrl?.trim() || '');
   const salesBadge = item.salesStatus ? '<div class="badge">Sale</div>' : '';
@@ -39,7 +36,6 @@ function createNewProductCard(item) {
   `;
 }
 
-// 🛍 Завантаження Selected Products
 async function loadProducts() {
   try {
     const data = await fetchData();
@@ -49,7 +45,7 @@ async function loadProducts() {
 
     const container = document.querySelector('.product-grid');
     if (!container) {
-      console.warn('⚠️ Container ".product-grid" not found');
+      console.warn(' Container ".product-grid" not found');
       return;
     }
 
@@ -58,13 +54,12 @@ async function loadProducts() {
         ? selectedProducts.map(createProductCard).join('')
         : '<p>No products found.</p>';
 
-    console.log(`✅ Rendered ${selectedProducts.length} selected products`);
+    console.log(`Rendered ${selectedProducts.length} selected products`);
   } catch (error) {
-    console.error('❌ Error loading Selected Products:', error);
+    console.error('Error loading Selected Products:', error);
   }
 }
 
-// 🆕 Завантаження New Products Arrival
 async function loadNewProducts() {
   try {
     const data = await fetchData();
@@ -74,7 +69,7 @@ async function loadNewProducts() {
 
 const container = document.querySelector('.new-products-grid');
     if (!container) {
-      console.warn('⚠️ Container ".new-products-grid" not found');
+      console.warn('Container ".new-products-grid" not found');
       return;
     }
 
@@ -83,13 +78,12 @@ const container = document.querySelector('.new-products-grid');
         ? newProducts.map(createNewProductCard).join('')
         : '<p>No new products available.</p>';
 
-    console.log(`✅ Rendered ${newProducts.length} new products`);
+    console.log(`Rendered ${newProducts.length} new products`);
   } catch (error) {
-    console.error('❌ Error loading New Products Arrival:', error);
+    console.error(' Error loading New Products Arrival:', error);
   }
 }
 
-// 🚀 Запуск після завантаження DOM
 document.addEventListener('DOMContentLoaded', () => {
   loadProducts();
   loadNewProducts();

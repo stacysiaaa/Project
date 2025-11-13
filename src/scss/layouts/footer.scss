@@ -1,3 +1,6 @@
+@use "../abstracts/variables" as vars;
+
+
 footer {
   display: flex;
   justify-content: space-between;
@@ -22,9 +25,10 @@ footer {
   }
 
   p {
-    color: #666;
+    color:vars.$color-gray;
   }
 }
+  
 
 .footer-columns {
   display: flex;
@@ -66,9 +70,10 @@ footer {
   }
 
   p {
-    color: #666;
+    color: vars.$color-gray;
     margin-bottom: 10px;
   }
+   
 
   .contact-list {
     list-style: none;

@@ -1,8 +1,10 @@
 @use "../abstracts/mixins" as m;
+@use "../abstracts/variables" as vars;
+
 
 .top-bar {
   @include m.flex-space-between;
-  padding: 0 0 20px 0;
+  padding: 0 0 30px 0;
   background-color: #fff;
   align-items: center;
   margin-top: 20px;
@@ -10,6 +12,7 @@
 
   .logo {
     font-weight: bold;
+    color:vars.$secondary-color;
   }
 
   .social-icons img {
@@ -30,6 +33,8 @@ nav {
   width: 100%;
   display: flex;
   justify-content: center; // центр горизонтально
+  margin-top: 25px;
+  margin-bottom: 25px;
 }
 
 .main-menu {
@@ -41,15 +46,13 @@ nav {
 
   li a {
     text-decoration: none;
-    color: #000;
+    color: vars.$primary-color;
     font-weight: 500;
 
     &:hover {
-      color: #b92770;
+       color:vars.$secondary-color;;
     }
 
-    &.active {
-      color: #b92770;
-    }
+    
   }
 }

@@ -11,7 +11,8 @@
   justify-content: center;    // horizontal centering
   align-items: center;        // vertical centering
   padding: 12px 24px;         // add padding for better size
-  border-radius: 5px;         // optional: rounded corners
+  border-radius: 5px;  
+  border:none;       // optional: rounded corners
 }
 
 .btn--primary {

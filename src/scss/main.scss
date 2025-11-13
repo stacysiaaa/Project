@@ -6,6 +6,8 @@
 @use 'pages/about';
 @use 'pages/catalog';
 @use 'pages/cart';
+@use 'pages/contact';
+
 
 
 * {
@@ -57,7 +59,7 @@ body {
 }
 
 .promo-overlay p {
-  color: #ffffff;
+  color: vars.$color-light;
   max-width: 393px;
   margin-bottom: 25px;
 }
@@ -114,7 +116,7 @@ body {
 
 .promo-overlay h3 {
   font-size: 40px;
-  color: #ffffff;
+  color: vars.$color-light;
   margin-bottom: 30px;
 }
 
@@ -128,7 +130,7 @@ body {
   }
 
   p {
-    color: #666;
+    color: vars.$color-gray;
     margin-bottom: 30px;
   }
 
@@ -179,231 +181,6 @@ body {
   }
 }
 
-/*
-.products {
-  text-align: center;
-  padding: 50px 0;
-
-  .product-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-    gap: 20px;
-    padding: 20px;
-    justify-items: center;
-  }
-
-  .product-card {
-    position: relative;
-    width: 300px;
-    background-color: #fff;
-    border-radius: 8px;
-    overflow: hidden;
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
-    padding-bottom: 15px;
-    /*
-
-    &.card1 { background-image: url("../../src/images/png/travel-suitcases-one.png"); }
-    &.card2 { background-image: url("../../src/images/png/travel-suitcases-two.png"); }
-    &.card3 { background-image: url("../../src/images/png/travel-suitcases-three.png"); }
-    &.card4 { background-image: url("../../src/images/png/travel-suitcases-four.png"); }
-    
-
-    .product-image {
-      width: 296px;
-      height: 400px;
-      background-size: cover;
-      background-position: center;
-      background-repeat: no-repeat;
-      display: block;
-    }
-
-    .badge {
-      position: absolute;
-      top: 10px;
-      left: 10px;
-      background-color: crimson;
-      color: white;
-      padding: 5px 10px;
-      font-weight: bold;
-      border-radius: 4px;
-    }
-
-    h3 {
-      margin: 15px 0 5px;
-    }
-  }
-}
-
-.new-products {
-  text-align: center;
-  padding: 50px 0;
-
-    .new-product-card {
-    position: relative;
-    width: 300px;
-    background-color: #fff;
-    border-radius: 8px;
-    overflow: hidden;
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
-    padding-bottom: 15px;
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
-
-    &:hover {
-      transform: translateY(-5px);
-      box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
-    }
-
-  h2 {
-    font-size: 28px;
-    margin-bottom: 5px;
-  }
-
-  p {
-    color: #666;
-    margin-bottom: 30px;
-  }
-
-  .new-products-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-    gap: 20px;
-    padding: 20px;
-    justify-items: center;
-  }
-
-
-    .new-product-image {
-      width: 296px;
-      height: 400px;
-      background-size: cover;
-      background-position: center;
-      background-repeat: no-repeat;
-      display: block;
-    }
-
-    .badge {
-      position: absolute;
-      top: 10px;
-      left: 10px;
-      background-color: crimson;
-      color: white;
-      padding: 5px 10px;
-      font-weight: bold;
-      border-radius: 4px;
-    }
-
-    h3 {
-      margin: 15px 0 5px;
-      font-size: 18px;
-      color: #222;
-    }
-
-    .price {
-      color: #444;
-      font-weight: bold;
-      margin-bottom: 10px;
-    }
-
-    button {
-      background-color: #000;
-      color: #fff;
-      padding: 10px 20px;
-      border: none;
-      cursor: pointer;
-      border-radius: 4px;
-      transition: background-color 0.3s ease;
-
-      &:hover {
-        background-color: #b92770;
-      }
-    }
-  }
-}
-*/
-/*
-%product-section {
-  text-align: center;
-  padding: 50px 0;
-
-  .product-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-    gap: 20px;
-    padding: 20px;
-    justify-items: center;
-  }
-
-  .product-card {
-    position: relative;
-    width: 300px;
-    background-color: #fff;
-    border-radius: 8px;
-    overflow: hidden;
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
-    padding-bottom: 15px;
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
-
-    &:hover {
-      transform: translateY(-5px);
-      box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
-    }
-
-    .product-image {
-      width: 296px;
-      height: 400px;
-      background-size: cover;
-      background-position: center;
-      background-repeat: no-repeat;
-      display: block;
-    }
-
-    .badge {
-      position: absolute;
-      top: 10px;
-      left: 10px;
-      background-color: crimson;
-      color: white;
-      padding: 5px 10px;
-      font-weight: bold;
-      border-radius: 4px;
-    }
-
-    h3 {
-      margin: 15px 0 5px;
-      font-size: 18px;
-      color: #222;
-    }
-
-    .price {
-      color: #444;
-      font-weight: bold;
-      margin-bottom: 10px;
-    }
-
-    button {
-      background-color: #000;
-      color: #fff;
-      padding: 10px 20px;
-      border: none;
-      cursor: pointer;
-      border-radius: 4px;
-      transition: background-color 0.3s ease;
-
-      &:hover {
-        background-color: #b92770;
-      }
-    }
-  }
-}
-
-.products {
-  @extend %product-section;
-}
-
-.new-products {
-  @extend %product-section;
-}
-*/
 .products {
   text-align: center;
   padding: 50px 0;
@@ -414,27 +191,31 @@ body {
   }
 
   p {
-    color: #666;
+    color: vars.$color-gray;
     margin-bottom: 30px;
   }
 
   .product-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-    gap: 20px;
+    gap: 25px;
     padding: 20px;
     justify-items: center;
+    align-items: stretch; // усі картки однакової висоти
   }
 
   .product-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between; // розтягує контент
+    align-items: center;
     position: relative;
     width: 300px;
     background-color: #fff;
     border-radius: 8px;
     overflow: hidden;
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
-    padding-bottom: 15px;
     transition: transform 0.3s ease, box-shadow 0.3s ease;
+    padding-bottom: 20px;
 
     &:hover {
       transform: translateY(-5px);
@@ -442,52 +223,46 @@ body {
     }
 
     .product-image {
-      width: 296px;
-      height: 400px;
+      width: 100%;
+      height: 350px;
       background-size: cover;
       background-position: center;
       background-repeat: no-repeat;
-      display: block;
+      border-radius: 6px;
+      margin-bottom: 15px;
     }
 
     .badge {
       position: absolute;
       top: 10px;
       left: 10px;
-      background-color: crimson;
+      background-color:vars.$secondary-color;;
       color: white;
       padding: 5px 10px;
       font-weight: bold;
       border-radius: 4px;
+      font-size: 13px;
     }
 
     h3 {
-      margin: 15px 0 5px;
       font-size: 18px;
-      color: #222;
+      font-weight: 600;
+      color: vars.$color-dark;
+      line-height: 1.3;
+      min-height: 50px; // однакова висота для назв (2 рядки)
+      margin-bottom: 10px;
     }
 
     .price {
       color: #444;
       font-weight: bold;
-      margin-bottom: 10px;
+      margin-bottom: 15px;
+      font-size: 17px;
     }
 
-    button {
-      background-color: #000;
-      color: #fff;
-      padding: 10px 20px;
-      border: none;
-      cursor: pointer;
-      border-radius: 4px;
-      transition: background-color 0.3s ease;
-
-      &:hover {
-        background-color: #b92770;
-      }
-    }
   }
 }
+
 
 .new-products {
   text-align: center;
@@ -499,7 +274,7 @@ body {
   }
 
   p {
-    color: #666;
+    color: vars.$color-gray;
     margin-bottom: 30px;
   }
 
@@ -517,7 +292,6 @@ body {
     background-color: #fff;
     border-radius: 8px;
     overflow: hidden;
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
     padding-bottom: 15px;
     transition: transform 0.3s ease, box-shadow 0.3s ease;
 
@@ -539,7 +313,7 @@ body {
       position: absolute;
       top: 10px;
       left: 10px;
-      background-color: crimson;
+      background-color: vars.$secondary-color;
       color: white;
       padding: 5px 10px;
       font-weight: bold;
@@ -549,7 +323,8 @@ body {
     h3 {
       margin: 15px 0 5px;
       font-size: 18px;
-      color: #222;
+      color: vars.$color-dark;
+      min-height: 50px;
     }
 
     .price {
@@ -559,7 +334,7 @@ body {
     }
 
     button {
-      background-color: #000;
+      background-color:vars.$secondary-color;;
       color: #fff;
       padding: 10px 20px;
       border: none;
@@ -568,7 +343,7 @@ body {
       transition: background-color 0.3s ease;
 
       &:hover {
-        background-color: #b92770;
+        background-color:vars.$secondary-color;;
       }
     }
   }
@@ -633,7 +408,7 @@ body {
       color: #000;
 
       span {
-        color: #b92770;
+        color:vars.$secondary-color;;
         font-weight: 700;
       }
     }
@@ -691,6 +466,76 @@ body {
           font-size: 14px;
           line-height: 1.5;
         }
+      }
+    }
+  }
+}
+
+.offer {
+  position: relative;
+background-image: url("../../src/images/png/offer-img.png");
+  background-size: cover;
+  background-position: center;
+  color: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  max-width: 1300px;
+  height: 407px;
+
+  .offer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+padding: 60px 80px;
+    gap: 40px;
+  }
+
+  .offer-left {
+    h2 {
+font-size:223px;
+      font-weight: 800;
+      margin-bottom: 15px;
+      line-height: 1;
+    }
+
+    p {
+      color: #ddd;
+      font-size: 20px;
+      font-weight:400;
+    }
+  }
+
+  .offer-right {
+    padding: 25px 35px;
+ 
+
+    h3 {
+      font-size: 26px;
+      font-weight: 700;
+      color: #fff;
+      margin-bottom: 15px;
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 5px;
+    }
+
+    p {
+      color: #eee;
+      margin-bottom: 20px;
+      line-height: 1.6;
+    }
+
+    .btn--secondary {
+      background-color: #b92770;
+      color: #fff;
+      padding: 12px 25px;
+      border-radius: 4px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: background-color 0.3s ease;
+
+      &:hover {
+        background-color: darken(#b92770, 10%);
       }
     }
   }
