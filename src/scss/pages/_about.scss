@@ -1,5 +1,11 @@
+@use "../abstracts/mixins" as m;
+@use "../abstracts/variables" as vars;
+
+
+
+
 .about-us {
-  position: relative; /* 🔹 дозволяє абсолютне позиціонування всередині */
+  position: relative; 
   background-image: url("../../src/images/png/about-us-banner.png");
   background-size: cover;
   background-position: center;
@@ -11,12 +17,12 @@
   margin: 0 auto;
 
   .about-us-content {
-    position: absolute; /* 🔹 позиціонуємо відносно .about-us */
+    position: absolute; 
     top: 50%;
     left: 50%;
-    transform: translate(-50%, -50%); /* 🔹 центрування по осі X і Y */
+    transform: translate(-50%, -50%); 
     text-align: center;
-    z-index: 1; /* щоб було поверх затемнення */
+    z-index: 1; 
     max-width: 429px;
     margin: 0 auto;
 
@@ -76,9 +82,7 @@
   }
 }
 .new-arrivals {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
+    @include m.flex-space-between;
   gap: 40px;
   padding: 80px 0;
   max-width: 1300px;

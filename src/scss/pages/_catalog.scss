@@ -1,4 +1,6 @@
+@use "../abstracts/mixins" as m;
 @use "../abstracts/variables" as vars;
+
 
 .catalog-products {
   text-align: center;
@@ -80,9 +82,7 @@
 
 
 .catalog-toolbar {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
+    @include m.flex-space-between;
   margin: 30px 0;
 
   

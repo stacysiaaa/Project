@@ -4,13 +4,14 @@
   cursor: pointer;
   text-align: center;
   font-weight: bold;
-  font-size: 18px;
+  font-size: 17px;
   display: inline-flex;
   justify-content: center;
   align-items: center;
   padding: 12px 24px;
-  border-radius: 5px;
   border: none;
+  font-family: "Montserrat";
+  border-radius: 4px;
 }
 
 .btn--primary {
@@ -23,14 +24,31 @@
   justify-content: space-between;
   align-items: center;
   padding: 0 0 30px 0;
-  background-color: #fff;
+  background-color: #ffffff;
   align-items: center;
   margin-top: 20px;
-  border-bottom: 1px solid #727174;
+  border-bottom: 2px solid rgba(0, 0, 0, 0.3);
 }
 .top-bar .logo {
   font-weight: bold;
   color: #B92770;
+  padding-left: 15px;
+  font-size: 30px;
+}
+.top-bar .logo-icon {
+  display: flex;
+  width: 35px;
+  height: 35px;
+  background-color: #B92770;
+  justify-content: center;
+  align-items: center;
+  border-radius: 4px;
+  margin-right: 5px;
+}
+.top-bar .logo-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
 }
 .top-bar .social-icons img {
   margin-right: 10px;
@@ -160,7 +178,7 @@ footer {
 }
 
 .about-us {
-  position: relative; /* 🔹 дозволяє абсолютне позиціонування всередині */
+  position: relative;
   background-image: url("../../src/images/png/about-us-banner.png");
   background-size: cover;
   background-position: center;
@@ -172,12 +190,12 @@ footer {
   margin: 0 auto;
 }
 .about-us .about-us-content {
-  position: absolute; /* 🔹 позиціонуємо відносно .about-us */
+  position: absolute;
   top: 50%;
   left: 50%;
-  transform: translate(-50%, -50%); /* 🔹 центрування по осі X і Y */
+  transform: translate(-50%, -50%);
   text-align: center;
-  z-index: 1; /* щоб було поверх затемнення */
+  z-index: 1;
   max-width: 429px;
   margin: 0 auto;
 }
@@ -552,8 +570,8 @@ footer {
 .contact-details {
   display: flex;
   justify-content: space-between;
-  padding: 100px 0;
   align-items: center;
+  padding: 100px 0;
   margin: 0 auto;
 }
 
@@ -597,8 +615,7 @@ footer {
 }
 
 body {
-  font-family: "Montserrat", sans-serif;
-  color: #000000;
+  font-family: "Montserrat";
   margin: 0 auto;
 }
 
@@ -606,6 +623,8 @@ body {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  padding-top: 40px;
+  padding-bottom: 40px;
 }
 
 .banner-text h1 {
@@ -616,6 +635,9 @@ body {
 .banner-text p {
   margin-bottom: 15px;
   font-size: 17px;
+  font-family: "Montserrat";
+  max-width: 640px;
+  font-weight: 400;
 }
 
 .container {
@@ -637,6 +659,7 @@ body {
   position: relative;
   margin-top: -50px;
   z-index: 2;
+  background-color: #ffffff;
 }
 
 .promo-overlay p {
@@ -657,6 +680,7 @@ body {
   max-height: 399px;
   opacity: 1;
   margin-left: 25px;
+  margin-right: 30px;
 }
 
 .promo-info img {
@@ -668,9 +692,14 @@ body {
   margin-bottom: 20px;
 }
 
-.promo-text p {
+.promo-position {
   font-size: 17px;
   color: #504E4A;
+}
+
+.promo-name {
+  font-weight: 700;
+  font-size: 20px;
 }
 
 .promo-image {
@@ -723,7 +752,7 @@ body {
   position: relative;
   width: 296px;
   height: 600px;
-  color: #fff;
+  background-color: #ffffff;
   display: flex;
   align-items: flex-end;
   background-size: cover;
@@ -781,8 +810,7 @@ body {
   align-items: center;
   position: relative;
   width: 300px;
-  background-color: #fff;
-  border-radius: 8px;
+  background-color: #ffffff;
   overflow: hidden;
   transition: transform 0.3s ease, box-shadow 0.3s ease;
   padding-bottom: 20px;
@@ -805,9 +833,10 @@ body {
   top: 10px;
   left: 10px;
   background-color: #B92770;
+  color: #ffffff;
+  font-weight: bold;
   color: white;
   padding: 5px 10px;
-  font-weight: bold;
   border-radius: 4px;
   font-size: 13px;
 }
@@ -848,8 +877,7 @@ body {
 .new-products .new-product-card {
   position: relative;
   width: 300px;
-  background-color: #fff;
-  border-radius: 8px;
+  background-color: #ffffff;
   overflow: hidden;
   padding-bottom: 15px;
   transition: transform 0.3s ease, box-shadow 0.3s ease;
@@ -903,7 +931,7 @@ body {
 .testimonials {
   text-align: center;
   padding: 80px 0;
-  background-color: #fff;
+  background-color: #ffffff;
 }
 .testimonials h2 {
   font-size: 28px;
@@ -923,8 +951,7 @@ body {
   margin: 0 auto;
 }
 .testimonials .testimonial-card {
-  background: #fff;
-  border-radius: 10px;
+  background-color: #ffffff;
   padding: 30px 20px;
   box-shadow: 0 10px 25px rgba(0, 0, 0, 0.07);
   transition: transform 0.3s ease, box-shadow 0.3s ease;
@@ -963,13 +990,6 @@ body {
   padding: 40px 0;
   position: relative;
   overflow: hidden;
-}
-.benefits::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  opacity: 0.15;
-  background-repeat: repeat-x;
 }
 .benefits .container {
   position: relative;

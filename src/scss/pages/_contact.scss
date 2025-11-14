@@ -1,3 +1,8 @@
+@use "../abstracts/mixins" as m;
+@use "../abstracts/variables" as vars;
+
+
+
 .contact-us {
   position: relative; 
   background-image: url("../../src/images/png/contact-us.png");
@@ -33,10 +38,8 @@
   }
 }
 .contact-details {
-  display: flex;
-  justify-content: space-between;
+      @include m.flex-space-between;
   padding: 100px 0;
-  align-items: center;
   margin: 0 auto;
 }
 
