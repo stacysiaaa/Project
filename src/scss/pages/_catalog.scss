@@ -226,3 +226,87 @@
     }
   }
 }
+
+
+.size-filter, .color-filter, .category-filter, .sales-filter{
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+#color-select, #size-select,#category-select {
+  font-size:13px;
+  color:#727174;
+  border:2px solid #E9E9ED;
+  background-color:#FFFFFF;
+  padding:10px;
+  height:40px;
+  width: 300px;
+  cursor:pointer;
+}
+
+.filtering{
+  display: flex;
+    justify-content: start;
+    align-items: center;
+    margin: 30px 0;
+    gap:20px;
+    border-top: 2px solid #B92770;
+        border-bottom: 2px solid #B92770;
+padding: 15px;
+
+}
+
+.filter-buttons{
+  gap:20px;
+  display: flex;
+  margin-bottom: 20px;
+}
+
+.filter {
+  position: relative;
+  display: inline-block;
+}
+
+.filter__toggle {
+  padding: 8px 14px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  background: #fff;
+  cursor: pointer;
+}
+
+/* сам дропдаун */
+.filter__dropdown {
+  position: absolute;
+  top: 110%;
+  left: 0;
+  min-width: 160px;
+  padding: 8px 0;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  background: #fff;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+  display: none;
+  z-index: 10;
+}
+
+/* кнопки всередині */
+.filter__option {
+  display: block;
+  width: 100%;
+  padding: 6px 12px;
+  text-align: left;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+.filter__option:hover {
+  background: #f2f4ff;
+}
+
+/* ✨ магія hover */
+.filter:hover .filter__dropdown {
+  display: block;
+}

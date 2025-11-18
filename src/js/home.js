@@ -1,5 +1,6 @@
 async function fetchData() {
   const response = await fetch('./assets/data.json');
+
   if (!response.ok) {
     throw new Error(`HTTP error! Status: ${response.status}`);
   }
@@ -16,7 +17,7 @@ function createProductCard(item) {
       <div class="product-image" style="background-image: url('${imageUrl}')"></div>
       <h3>${item.name}</h3>
       <p class="price">$${item.price}</p>
-      <button class="btn btn--primary">Add To Cart</button>
+<button class="btn btn--primary add-to-cart" data-id="${item.id}">Add To Cart</button>
     </div>
   `;
 }
@@ -26,7 +27,7 @@ function createNewProductCard(item) {
   const salesBadge = item.salesStatus ? '<div class="badge">Sale</div>' : '';
 
   return `
-    <div class="new-product-card">
+    <div class="new-product-card" data-id="${item.id}">
       ${salesBadge}
       <div class="new-product-image" style="background-image: url('${imageUrl}')"></div>
       <h3>${item.name}</h3>
@@ -88,3 +89,5 @@ document.addEventListener('DOMContentLoaded', () => {
   loadProducts();
   loadNewProducts();
 });
+
+

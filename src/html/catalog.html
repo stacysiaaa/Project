@@ -32,6 +32,75 @@
           </div>
         </div>
       </div>
+
+      <div id="filters-wrapper">
+      <section id="filters-panel" class="filtering">
+        <div class="size-filter">
+          <label for="size-select">Size</label>
+
+
+        <select id="size-select" >
+          <option value="default">Choose option</option>
+       <option value="S">S</option>
+        <option value="M">M</option>
+        <option value="L">L</option>
+                <option value="XL">XL</option>
+                <option value="S-L">S-L</option>
+                <option value="S, M, L">S, M, XL</option>
+
+
+        </select>
+
+        </div>
+
+        <div class="color-filter">
+          <label for="color-select">Color</label>
+  <select id="color-select">
+    <option value="default">Choose color</option>
+    <option value="red">Red</option>
+    <option value="blue">Blue</option>
+    <option value="green">Green</option>
+    <option value="black">Black</option>
+    <option value="grey">Grey</option>
+    <option value="yellow">Yellow</option>
+    <option value="pink">Pink</option>
+  </select>
+        </div>
+
+
+
+<div class="category-filter">
+  <label for="category-select">Category</label>
+  <select id="category-select">
+    <option value="default">Choose category</option>
+    <option value="carry-ons">Carry-ons</option>
+    <option value="suitcases">Suitcases</option>
+    <option value="luggage sets">Luggage sets</option>
+    <option value="kids luggage">Kids' luggage</option>
+  </select>
+</div>
+
+<div class="sales-filter">
+  <label class="filter-title" for="salesStatus">Sales</label>
+
+  <label class="sales-toggle">
+    <input type="checkbox" id="salesStatus">
+    <span class="custom-dot"></span>
+  </label>
+</div>
+
+
+
+
+      </section>
+
+
+      <div class="filter-buttons">
+        <button id="clearFiltersBtn" class="btn btn--primary">Clear filters</button>
+                <button id="hideFiltersBtn" class="btn btn--primary">Hide filters</button>
+
+      </div>
+      </div>
     </div>
 
 <main>
@@ -47,35 +116,11 @@
 
     
   </div>
-  <section class="benefits">
-  <div class="container">
-    <h3>Our Benefits</h3>
-    <div class="benefits-grid">
-      <div class="benefit-item">
-        <img src="images/svg/plane.svg" alt="icon1">
-        <p>Velit nisl sodales eget donec quis, volutpat orci.</p>
-      </div>
-      <div class="benefit-item">
-        <img src="images/svg/truck.svg" alt="icon2">
-        <p>Dolor eu varius. Morbi fermentum velit nisl.</p>
-      </div>
-      <div class="benefit-item">
-        <img src="images/svg/money.svg" alt="icon3">
-        <p>Malesuada fames ac ante ipsum primis in faucibus.</p>
-      </div>
-      <div class="benefit-item">
-        <img src="images/svg/hat.svg" alt="icon4">
-        <p>Nei sodales eget donec quis, volutpat orci.</p>
-      </div>
-    </div>
-  </div>
-</section>
+ 
 </main>
 
 
-    <div class="container">
       <div id="footer-placeholder"></div>
-    </div>
 
     <script src="../js/catalog.js"></script>
     <script src="../js/main.js"></script>

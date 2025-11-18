@@ -11,8 +11,8 @@
   <title>Best shop</title>
   </head>
   <body>
-    <div class="container">
     <header id="site-header">
+          <div class="container">
         <div class="top-bar">
             <div class="social-icons">
                 <a href="#"><img src="images/svg/facebook.svg"></a>
@@ -21,31 +21,77 @@
 
             </div>
 
-            <div class="logo-nav">
-              <div class="logo-icon">
-           <img src="images/svg/best-shop-image.svg">
-           </div>
 
-                <div class="logo">
-                    <span>BEST SHOP</span>
-                </div>
-            </div>
+
+<div class="logo-nav">
+  <a href="index.html" class="logo">
+      <img src="images/svg/best-shop-image.svg" alt="Best Shop Logo" class="logo-icon">
+      <span>BEST SHOP</span>
+  </a>
+</div>
+
             <div class="user-cart">
-                <a href="#"><img src="images/svg/user.svg"></a>
-                <a href="#"><img src="images/svg/shopping-cart.svg"></a>
-            </div>
+                <a href="#"><img src="images/svg/user.svg" id="user-icon"></a>
+                
+<a href="html/cart.html" class="cart-icon">
+  <img id="shopping-cart"src="images/svg/shopping-cart.svg">
+
+  <span id="cart-count">
+    0</span>
+</a>           
+ </div>
 
         </div>
         <nav>
             <ul class="main-menu">
   <li><a href="index.html" class="active">Home</a></li>
 <li><a href="html/catalog.html">Catalog</a></li>
-          <li><a href="#">About Us</a></li>
-          <li><a href="#">Contact Us</a></li>
+          <li><a href="html/about.html">About Us</a></li>
+          <li><a href="html/contact.html">Contact Us</a></li>
         </ul>
       </nav>
+        </div>
+
   </header>
+
+    <div id="login-modal" class="modal">
+  <div class="modal-content">
+    <span class="close">&times;</span>
+
+  <div class="form-field">
+  <label>Email address <span class="req">*</span></label>
+  <input type="email" id="login-email" 
+        required>
+          <small class="error-message"></small>
+
+</div>
+
+<div class="form-field">
+  <label>Password <span class="req">*</span></label>
+
+  <div class="password-wrapper">
+    <input type="password" id="login-password" required/>
+
+    <img src="images/svg/eye.svg" alt="Show password" id="toggle-password">
   </div>
+        <small class="error-message"></small>
+
+</div>
+
+<div class="remember-row">
+  <label class="remember">
+    <input type="checkbox">
+    <span>Remember me</span>
+
+  </label>
+
+  <a href="#" class="forgot">Forgot Your Password?</a>
+</div>
+
+    <button id="login-btn">Log In</button>
+  </div>
+</div>
+
 
 <div class="gray-container">
   <div class="container">
@@ -90,49 +136,86 @@
   </section>
   </div>
 
-  <div class="container">
-    <section class="suitcases">
-  <h2>Travel suitcases</h2>
-  <p>Duis vestibulum elit vel neque pharetra</p>
+<div class="container">
+  <section class="suitcases">
+    <h2>Travel suitcases</h2>
+    <p>Duis vestibulum elit vel neque pharetra</p>
 
-  <div class="suitcase-grid">
-    <div class="suitcase-card card1">
-      <div class="card-text">
-        <h3>Duis vestibulum elit vel neque.</h3>
-        <p>Duis vestibulum vel neque pharetra vulputate. Quisque scelerisque nisi.</p>
+    <div class="suitcase-slider">
+      
+      <div class="slide card1">
+        <div class="random-text"></div>
+        <div class="card-text">
+          <h3>Duis vestibulum elit vel neque.</h3>
+          <p>Duis vestibulum vel neque pharetra vulputate.</p>
+        </div>
+      </div>
+
+      <div class="slide card2">
+        <div class="random-text"></div>
+        <div class="card-text">
+          <h3>Neque vestibulum elit vel neque.</h3>
+          <p>Duis vestibulum vel neque pharetra vulputate.</p>
+        </div>
+      </div>
+
+      <div class="slide card3">
+        <div class="random-text"></div>
+        <div class="card-text">
+          <h3>Elituis stibulum elit vel neque.</h3>
+          <p>Duis vestibulum vel neque pharetra vulputate.</p>
+        </div>
+      </div>
+
+      <div class="slide card4">
+        <div class="random-text"></div>
+        <div class="card-text">
+          <h3>Vel vestibulum elit tuvel euqen.</h3>
+          <p>Duis vestibulum vel neque pharetra vulputate.</p>
+        </div>
+      </div>
+
+      <div class="slide card4">
+        <div class="random-text"></div>
+        <div class="card-text">
+          <h3>Vel vestibulum elit tuvel euqen.</h3>
+          <p>Duis vestibulum vel neque pharetra vulputate.</p>
+        </div>
+      </div>
+
+      <div class="slide card4">
+        <div class="random-text"></div>
+        <div class="card-text">
+          <h3>Vel vestibulum elit tuvel euqen.</h3>
+          <p>Duis vestibulum vel neque pharetra vulputate.</p>
+        </div>
+      </div>
+
+      <div class="slide card4">
+        <div class="random-text"></div>
+        <div class="card-text">
+          <h3>Vel vestibulum elit tuvel euqen.</h3>
+          <p>Duis vestibulum vel neque pharetra vulputate.</p>
+        </div>
+      </div>
+
+      <div class="slide card4">
+        <div class="random-text"></div>
+        <div class="card-text">
+          <h3>Vel vestibulum elit tuvel euqen.</h3>
+          <p>Duis vestibulum vel neque pharetra vulputate.</p>
+        </div>
       </div>
     </div>
+  </section>
+</div>
 
-    <div class="suitcase-card card2">
-      <div class="card-text">
-        <h3>Neque vestibulum elit vel neque.</h3>
-        <p>Duis vestibulum vel neque pharetra vulputate. Quisque scelerisque nisi.</p>
-      </div>
-    </div>
-
-    <div class="suitcase-card card3">
-      <div class="card-text">
-        <h3>Elituis stibulum elit vel neque.</h3>
-        <p>Duis vestibulum vel neque pharetra vulputate. Quisque scelerisque nisi.</p>
-      </div>
-    </div>
-
-    <div class="suitcase-card card4">
-      <div class="card-text">
-        <h3>Vel vestibulum elit tuvel euqen.</h3>
-        <p>Duis vestibulum vel neque pharetra vulputate. Quisque scelerisque nisi.</p>
-      </div>
-    </div>
-  </div>
-</section>
-  </div>
-
+<!--Selected Products-->
   <div class="container">
 <section class="products">
   <h2>Selected Products</h2>
   <p>Duis vestibulum elit vel neque pharetra</p>
 
-  <!-- Контейнер, у який JS вставить картки -->
   <div class="product-grid"></div>
 </section>
 </div>
@@ -156,7 +239,7 @@
 </section>
 </div>
 
-
+<!--New Products-->
 <div class="container">
 <section class="new-products">
   <h2>New Products Arrival</h2>
@@ -201,77 +284,86 @@
 </section>
 
 
-<section class="benefits">
-  <div class="container">
-    <h3>Our Benefits</h3>
-    <div class="benefits-grid">
-      <div class="benefit-item">
-        <img src="images/svg/plane.svg" alt="icon1">
-        <p>Velit nisl sodales eget donec quis, volutpat orci.</p>
-      </div>
-      <div class="benefit-item">
-        <img src="images/svg/truck.svg" alt="icon2">
-        <p>Dolor eu varius. Morbi fermentum velit nisl.</p>
-      </div>
-      <div class="benefit-item">
-        <img src="images/svg/money.svg" alt="icon3">
-        <p>Malesuada fames ac ante ipsum primis in faucibus.</p>
-      </div>
-      <div class="benefit-item">
-        <img src="images/svg/hat.svg" alt="icon4">
-        <p>Nei sodales eget donec quis, volutpat orci.</p>
+<!--FOOTER-->
+<footer id="site-footer" class="footer">
+
+  <section class="benefits">
+    <div class="container">
+      <h3>Our Benefits</h3>
+
+      <div class="benefits-grid">
+        <div class="benefit-item">
+          <img src="images/svg/plane.svg" alt="">
+          <p>Velit nisl sodales eget donec quis, volutpat orci.</p>
+        </div>
+
+        <div class="benefit-item">
+          <img src="images/svg/truck.svg" alt="">
+          <p>Dolor eu varius. Morbi fermentum velit nisl.</p>
+        </div>
+
+        <div class="benefit-item">
+          <img src="images/svg/money.svg" alt="">
+          <p>Malesuada fames ac ante ipsum primis in faucibus.</p>
+        </div>
+
+        <div class="benefit-item">
+          <img src="images/svg/hat.svg" alt="">
+          <p>Nei sodales eget donec quis, volutpat orci.</p>
+        </div>
       </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<div class="container">
-<footer id="site-footer" class="footer">
-  <div class="container-footer-flex">
-    <div class="footer-columns">
-    <div class="footer-column">
-      <h4>About Us</h4>
-      <ul>
-        <li><a href="#">Organisation</a></li>
-        <li><a href="#">Partners</a></li>
-        <li><a href="#">Clients</a></li>
-      </ul>
+
+  <div class="container">
+    <section class="footer-info">
+    <div class="container-footer-flex">
+
+      <div class="footer-columns">
+
+        <div class="footer-column">
+          <h4><a href="html/about.html">About Us</a></h4>
+          <ul>
+            <li><a href="#">Organisation</a></li>
+            <li><a href="#">Partners</a></li>
+            <li><a href="#">Clients</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-column">
+          <h4>Interesting Links</h4>
+          <ul>
+            <li><a href="#">Photo Gallery</a></li>
+            <li><a href="#">Our Team</a></li>
+            <li><a href="#">Socials</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-column">
+          <h4>Achievements</h4>
+          <ul>
+            <li><a href="#">Winning Awards</a></li>
+            <li><a href="#">Press</a></li>
+            <li><a href="#">Our Amazing Clients</a></li>
+          </ul>
+        </div>
+
       </div>
+
 
       <div class="footer-column">
-      <h4>Interesting Links</h4>
-      <ul>
-        <li><a href="#">Photo Gallery</a></li>
-        <li><a href="#">Our Team</a></li>
-        <li><a href="#">Socials</a></li>
-      </ul>
-    </div>
-    
-    <div class="footer-column">
-      <h4>Achievements</h4>
-      <ul>
-        <li><a href="#">Winning Awards</a></li>
-        <li><a href="#">Press</a></li>
-        <li><a href="#">Our Amazing Clients</a></li>
-      </ul>
-    </div>
-    
-    </div>
-
-      <h4>Shipping Information</h4>
-      <p>
-        Nulla eleifend pulvinar purus, molestie euismod odio imperdiet ac. Ut
-        sit amet erat nec nibh 
-        rhoncus varius in non lorem. Donec interdum, lectus in convallis pulvinar, enim elit porta sapien, vel finibus erat felis sed neque. Etiam aliquet neque sagittis erat tincidunt aliquam. 
-      </p>
-    </div>
-   
-
-    
+        <h4>Shipping Information</h4>
+        <p>
+          Nulla eleifend pulvinar purus, molestie euismod odio imperdiet ac. Ut sit amet erat nec nibh rhoncus varius in non lorem. Donec interdum, lectus in convallis pulvinar, enim elit porta sapien, 
+          vel finibus erat felis sed neque. Etiam aliquet neque sagittis erat tincidunt aliquam. 
+        </p>
+      </div>
+          </div>
 
 
     <div class="footer-column-contact">
-      <h4>Contact Us</h4>
+          <h4><a href="html/contact.html">Contact Us</a></h4>
       <p>Bendum dolor eu varius. Morbi fermentum velit sodales
         egetonec. volutpat orci. Sed ipsum felis, tristique egestas et, convallis ac velitn consequat nec luctus.
       </p>
@@ -291,12 +383,11 @@
     </div>
   </div>
 
+    </section>
+  </div>
 
 </footer>
-</div>
-
 <script src="./js/home.js"></script>
 <script src="./js/main.js"></script>
-
-
-  </body>
+</body>
+</html>

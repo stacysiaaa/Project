@@ -5,7 +5,7 @@
 
 .contact-us {
   position: relative; 
-  background-image: url("../../src/images/png/contact-us.png");
+  background-image: url("../../../src/images/png/contact-us.png");
   background-size: cover;
   background-position: center;
   color: #fff;
@@ -76,5 +76,94 @@
     font-size: 15px;
     line-height: 1.6;
     margin-bottom: 20px;
+  }
+}
+
+.feedback-section{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 100vh; 
+}
+
+
+.feedback-section__form{
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+    max-width: 633px;
+
+
+  .feedback-section__title {
+    font-size:25px;
+    font-weight:700;
+        margin-bottom: 35px;
+color:#000000;
+  }
+.feedback-section__subtitle {
+    font-size: 17px;
+color:#000000;
+    margin-bottom: 45px;
+  }
+}
+
+.feedback-section__image{
+  max-width: 627px;
+  max-height: 700px;
+}
+.feedback-form {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+
+  &__group {
+    display: flex;
+    flex-direction: column;}
+
+    label{
+      font-size:18px;
+      font-weight:700;
+      margin-bottom: 8px;
+      color: #000;
+    }
+
+    span{
+         color: #b05177;
+    }
+
+
+input,
+    textarea {
+      width: 632px;
+      padding: 12px 14px;
+      border: 2px solid #b05177;
+      border-radius: 4px;
+      font-size: 15px;
+      outline: none;
+      font-family: Montserrat, sans-serif;
+      color: #333;
+      transition: border-color 0.2s ease;
+
+      &:focus {
+        border-color: #7b2d51;
+      }
+    }
+
+    &__btn {
+    width: 90px;
+    padding: 10px 0;
+    border: none;
+    background-color: #b05177;
+    color: #fff;
+    font-size: 14px;
+    font-weight: 600;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: background 0.2s ease;
+
+    &:hover {
+      background-color: #7b2d51;
+    }
   }
 }

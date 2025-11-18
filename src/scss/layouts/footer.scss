@@ -1,36 +1,73 @@
-@use "../abstracts/variables" as vars;
-
-
-footer {
+.footer-info{
   display: flex;
-  justify-content: space-between;
   align-items: flex-start;
-  padding: 60px 0;
-  background-color: #fff;
-  color: #333;
-  font-size: 14px;
-  line-height: 1.6;
+  justify-content: space-between;
+    padding: 60px 0;
+    gap: 40px;
+
 }
 
-.container-footer-flex {
-  display: flex;
-  flex-direction: column;
-  flex: 1; /* займає всю доступну ширину лівої частини */
-  max-width: 640px;
+.footer-columns{
+  display:flex;
+  justify-content: space-between;
+  max-width: 639px;
+  margin-bottom: 30px;
+
+}
+
+.container-footer-flex{
+  max-width: 639px;
+}
+
+.footer-column-contact {
+  max-width: 373px;
+  max-height: 282px;
+  flex-shrink: 0;
 
   h4 {
-    font-weight: 600;
+    font-weight: 700;
     font-size: 15px;
-    margin-bottom: 10px;
+    margin-bottom: 15px;
+
   }
 
   p {
-    color:vars.$color-gray;
+   
+    margin-bottom: 30px;
   }
 }
-  
+   .contact-list {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    max-height: 282px;
+  gap: 60px; /* ✅ збільшує відстань між пунктами */
 
-.footer-columns {
+    li {
+      display: flex;
+      justify-content:left;
+      gap: 8px;
+      margin-bottom: 10px;
+       gap: 12px; 
+    }
+
+      img {
+        width: 18px;
+        height: 18px;
+        margin-top: 2px;
+      }
+
+      a {
+        text-decoration: none;
+        color: #d62828;
+
+        &:hover {
+          text-decoration: underline;
+        }
+      }
+   }
+
+   .footer-columns {
   display: flex;
   justify-content: space-between;
   gap: 40px;
@@ -49,7 +86,7 @@ footer {
 
       a {
         text-decoration: none;
-        color: #555;
+        color:#000000;
 
         &:hover {
           color: #d62828;
@@ -57,52 +94,26 @@ footer {
       }
     }
   }
+
+  p{
+    color:#000000;
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 1.6;
+  }
 }
 
-.footer-column-contact {
-  max-width: 373px;
-  flex-shrink: 0;
+.footer-column-contact h4 a{
+  text-decoration: none;
+  color:#000000
+  
+}
 
-  h4 {
-    font-weight: 600;
-    font-size: 15px;
-    margin-bottom: 10px;
-  }
+.footer-column h4 a{
+    text-decoration: none;
+color: #000000;
+}
 
-  p {
-    color: vars.$color-gray;
-    margin-bottom: 10px;
-  }
-   
-
-  .contact-list {
-    list-style: none;
-    padding: 0;
-    display: flex;
-    max-height: 282px;
-  gap: 60px; /* ✅ збільшує відстань між пунктами */
-
-    li {
-      display: flex;
-      justify-content:left;
-      gap: 8px;
-      margin-bottom: 10px;
-       gap: 12px; 
-
-      img {
-        width: 18px;
-        height: 18px;
-        margin-top: 2px;
-      }
-
-      a {
-        text-decoration: none;
-        color: #d62828;
-
-        &:hover {
-          text-decoration: underline;
-        }
-      }
-    }
-  }
+.footer-column h4{
+  margin-bottom: 15px;
 }
